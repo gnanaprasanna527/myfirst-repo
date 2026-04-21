@@ -1,0 +1,14 @@
+
+
+#MacOS
+.DS_store
+
+#Windows
+Thumbs.db
+
+
+#jARFiles
+*.jar
+
+[xyz]*.txt
+
